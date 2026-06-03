@@ -4,7 +4,7 @@ An interactive Excel sales dashboard built from raw coffee order data. It tracks
 
 ---
 
-## 📁 File Structure
+## File Structure
 
 The workbook contains **7 sheets**:
 
@@ -20,7 +20,7 @@ The workbook contains **7 sheets**:
 
 ---
 
-## 🗂️ Data Model
+## Data Model
 
 ### `orders` sheet — columns
 | Column | Description |
@@ -48,7 +48,7 @@ Example: `A-L-2.5` = Arabica, Light roast, 2.5 kg bag
 
 ---
 
-## 🔧 Excel Functions Used
+## Excel Functions Used
 
 ### XLOOKUP
 Used to pull customer and product data into the `orders` sheet, replacing older VLOOKUP logic.
@@ -88,16 +88,15 @@ i.e., `=E2 * L2`
 
 ---
 
-## ⚙️ Power Query (Get & Transform)
+## Power Query (Get & Transform)
 
 Power Query was used to clean and prepare data before analysis.
 
 ### Steps Applied
 
 1. **Changed Data Types**
-   - `Order Date` converted from Excel serial number to proper `Date` type
+   - `Order Date` converted from Excel serial number to proper custom format (dd/mmm/yyyy)
    - `Sales`, `Unit Price`, `Profit` columns set to `Decimal Number`
-   - `Quantity` set to `Whole Number`
 
 2. **Removed Duplicates**
    - Checked for and removed any duplicate Order IDs
@@ -118,7 +117,7 @@ Power Query was used to clean and prepare data before analysis.
 
 ---
 
-## 📊 Dashboard Features
+## Dashboard Features
 
 The `Dashboard` sheet provides an interactive summary including:
 
@@ -133,7 +132,7 @@ The `Dashboard` sheet provides an interactive summary including:
 
 ---
 
-## 📌 Pivot Tables Used
+## Pivot Tables Used
 
 | Pivot Table | Source | Purpose |
 |-------------|--------|---------|
@@ -143,7 +142,7 @@ The `Dashboard` sheet provides an interactive summary including:
 
 ---
 
-## 🚀 How to Use
+## How to Use
 
 1. Open the `.xlsx` file in **Microsoft Excel** (2016 or later recommended for XLOOKUP support)
 2. Navigate to the **Dashboard** sheet
@@ -152,18 +151,18 @@ The `Dashboard` sheet provides an interactive summary including:
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 - Microsoft Excel 2016+ (for XLOOKUP and modern PivotTable slicers)
 - Excel 365 recommended for full compatibility
 
 ---
 
-## 📂 Data Source
+## Data Source
 
-Raw data simulates a coffee sales business operating across:
-- 🇺🇸 United States
-- 🇮🇪 Ireland
-- 🇬🇧 United Kingdom
+Raw data Files are derived from Mo chen Channel on youtube
 
-With **1,000 customer records** and transactions spanning multiple years.
+
+## Author - Mohamed Salah 
+   This project is part of my portfolio, showcasing the Excel skills essential for data analyst roles. If you have any questions, feedback, or would like     to collaborate, feel free to get in touch!
+
