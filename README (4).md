@@ -1,4 +1,4 @@
-# ☕ Coffee Orders Sales Dashboard — Excel Project
+# Coffee Orders Sales Dashboard — Excel Project
 
 An interactive Excel sales dashboard built from raw coffee order data. It tracks total revenue, top customers, and country-level sales performance across four coffee types, three roast levels, and multiple bag sizes.
 
